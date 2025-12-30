@@ -1,0 +1,17 @@
+model: TenderNoticeItem
+fields:
+  project_name:
+    - xpath: '//td[contains(., "项目名称") or contains(., "标段名称")]/following-sibling::td[1]//text()'
+      priority: 10
+  project_no:
+    - xpath: '//td[contains(., "项目编号") or contains(., "标段编号")]/following-sibling::td[1]//text()'
+      priority: 10
+  buyer:
+    - xpath: '//td[contains(., "招标人") or contains(., "建设单位")]/following-sibling::td[1]//text()'
+      priority: 10
+  budget_amount:
+    - xpath: '//td[contains(., "最高限价") or contains(., "控制价") or contains(., "预算")]/following-sibling::td[1]//text()'
+      priority: 10
+  agent:
+    - xpath: '//td[contains(., "代理")]/following-sibling::td[1]//text()'
+      priority: 10

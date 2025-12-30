@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Logs and Debug
+*.log
+tools/debug_*.html
+tools/debug_*.txt
+
+# IDE settings
+.idea/
+.vscode/
+
+# Sensitive Data (Optional, user decision)
+tools/proxies.txt

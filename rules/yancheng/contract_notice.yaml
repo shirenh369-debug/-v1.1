@@ -1,0 +1,17 @@
+model: ContractItem
+fields:
+  project_name:
+    - xpath: '//td[contains(., "项目名称")]/following-sibling::td[1]//text()'
+      priority: 10
+  contract_name:
+    - xpath: '//td[contains(., "合同名称")]/following-sibling::td[1]//text()'
+      priority: 10
+  contract_amount:
+    - xpath: '//td[contains(., "合同金额")]/following-sibling::td[1]//text()'
+      priority: 10
+  signer:
+    - xpath: '//td[contains(., "签订单位") or contains(., "供应商")]/following-sibling::td[1]//text()'
+      priority: 10
+  sign_date:
+    - xpath: '//td[contains(., "签订日期")]/following-sibling::td[1]//text()'
+      priority: 10

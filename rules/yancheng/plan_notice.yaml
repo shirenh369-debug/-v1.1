@@ -1,0 +1,11 @@
+model: PlanNoticeItem
+fields:
+  project_name:
+    - xpath: '//td[contains(., "项目名称")]/following-sibling::td[1]//text()'
+      priority: 10
+  buyer:
+    - xpath: '//td[contains(., "招标人") or contains(., "建设单位")]/following-sibling::td[1]//text()'
+      priority: 10
+  budget_amount:
+    - xpath: '//td[contains(., "投资估算") or contains(., "概算") or contains(., "预算")]/following-sibling::td[1]//text()'
+      priority: 10

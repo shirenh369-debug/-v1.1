@@ -1,0 +1,14 @@
+model: CandidateNoticeItem
+fields:
+  project_name:
+    - xpath: '//td[contains(., "标段名称") or contains(., "项目名称")]/following-sibling::td[1]//text()'
+      priority: 10
+  candidate_name:
+    - xpath: '//td[contains(., "中标候选人")]/following-sibling::td[1]//text()'
+      priority: 10
+  bid_price:
+    - xpath: '//td[contains(., "投标报价") or contains(., "评审价")]/following-sibling::td[1]//text()'
+      priority: 10
+  candidate_rank:
+    - xpath: '//td[contains(., "排序") or contains(., "名次")]/following-sibling::td[1]//text()'
+      priority: 10

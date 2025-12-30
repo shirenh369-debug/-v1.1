@@ -1,0 +1,17 @@
+model: BidResultItem
+fields:
+  winner_name:
+    - xpath: '//td[contains(., "中标人") or contains(., "中标单位")]/following-sibling::td[1]//text()'
+      priority: 10
+  winning_amount:
+    - xpath: '//td[contains(., "中标价") or contains(., "中标金额")]/following-sibling::td[1]//text()'
+      priority: 10
+  project_manager:
+    - xpath: '//td[contains(., "项目经理")]/following-sibling::td[1]//text()'
+      priority: 10
+  project_name:
+    - xpath: '//td[contains(., "标段名称") or contains(., "项目名称")]/following-sibling::td[1]//text()'
+      priority: 10
+  project_no:
+    - xpath: '//td[contains(., "标段编号") or contains(., "项目编号")]/following-sibling::td[1]//text()'
+      priority: 10
